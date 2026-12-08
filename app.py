@@ -536,9 +536,7 @@ if selected_place:
         f"{selected_place.get('admin1', '')}"
     )
 
-    st.info(
-        f"🌾 Current Agricultural Season: {season}"
-    )
+
 
     if st.session_state.get("weather_location") != location_key:
 
